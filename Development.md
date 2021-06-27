@@ -19,9 +19,10 @@ If the following conditions are true, then label the PR with the `ready to merge
 - There are no reviews requesting changes from any reviewer with write access.
 - There are no unresolved conversations.
 - 48 hours (or if the `minor changes` label is applied, 24 hours) have passed since all of the following:
-    - the second approving review; and
+    - the second approving review;
     - the last approving review from a reviewer with write access which previously made a (not-dismissed) review
-      requesting changes.
+      requesting changes; and
+    - the last resolved conversation.
 
 > **Past this point be dragons!** May or may not be implemented, just some musings
 
